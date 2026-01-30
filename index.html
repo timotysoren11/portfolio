@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERN & React Native Developer | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="container nav-container">
+            <div class="logo">MERN<span>DEV</span></div>
+            <ul class="nav-links">
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="hero">
+            <div class="hero-content">
+                <h1>Building for <br><span id="typing-text"></span></h1>
+                <p>I am a Full-Stack MERN Developer and React Native Specialist. I build scalable web platforms and high-performance mobile applications with a focus on clean architecture.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="#" class="btn btn-outline">Download Resume</a>
+                </div>
+            </div>
+        </header>
+
+        <section id="projects">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <p>A selection of my recent web and mobile work.</p>
+            </div>
+            
+            <div class="project-grid">
+                <article class="card">
+                    <div class="card-header">
+                        <span class="card-tag">Full-Stack Web</span>
+                    </div>
+                    <h3>Inventory Management System</h3>
+                    <p>A robust dashboard featuring real-time stock updates via WebSockets and automated PDF reporting.</p>
+                    <div class="tech-stack">
+                        <span>Node.js</span><span>Express</span><span>MongoDB</span><span>React</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-header">
+                        <span class="card-tag">Mobile Application</span>
+                    </div>
+                    <h3>Fitness Tracker App</h3>
+                    <p>Native mobile experience with heart-rate tracking, social features, and offline data persistence.</p>
+                    <div class="tech-stack">
+                        <span>React Native</span><span>Redux</span><span>Firebase</span><span>Expo</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-header">
+                        <span class="card-tag">SaaS Architecture</span>
+                    </div>
+                    <h3>Collaboration Engine</h3>
+                    <p>High-concurrency API designed for team productivity. Optimized for massive data loads.</p>
+                    <div class="tech-stack">
+                        <span>PostgreSQL</span><span>Express</span><span>Redis</span><span>Docker</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Proficiency</h2>
+            <div class="skills-container">
+                <div class="skill-box">
+                    <strong>Frontend</strong>
+                    <p>React, Next.js, Tailwind, HTML5/CSS3</p>
+                </div>
+                <div class="skill-box">
+                    <strong>Mobile</strong>
+                    <p>React Native, Expo, Reanimated, Mobile UI</p>
+                </div>
+                <div class="skill-box">
+                    <strong>Backend</strong>
+                    <p>Node.js, Express, REST APIs, GraphQL</p>
+                </div>
+                <div class="skill-box">
+                    <strong>Cloud & DB</strong>
+                    <p>MongoDB, PostgreSQL, AWS, CI/CD</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contact-content">
+                <h2>Let's Talk Shop</h2>
+                <p>Currently open to full-time roles or high-impact freelance projects.</p>
+                <form action="https://formspree.io/f/xvzrbezw" method="POST" id="contact-form">
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea rows="4" placeholder="Message" required></textarea>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Inquiry</button>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2026 Developer Portfolio | Built with Semantic HTML, CSS, and JS.</p>
+                <div class="social-links">
+                    <a href="#">GitHub</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
